@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  dcentral-gitea:
+    build: ..
+    image: dcentral-gitea:latest
+    container_name: dcentral-gitea-lan
+    ports:
+      - "8080:8080"
+    environment:
+      - LOG_LEVEL=info
+    # Add lab-specific configuration
